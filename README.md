@@ -1,43 +1,39 @@
-# ✨ Roshni Aur Raasta — Development Organization
+# ✨ Roshni Aur Raasta — Where Heritage Inspires Opportunity
+
+🔗 **Live Website:** [https://roshniaurraasta.com/](https://roshniaurraasta.com/)
 
 > *"Empowering Women, Honoring Artisans — Celebrating the spirit of South Punjab."*
 
-A culturally rich, responsive web platform built from scratch for **Roshni Aur Raasta Development Organization**. The project is designed to preserve the heritage of Bahawalpur and South Punjab, bring local handicrafts into the spotlight, and connect talented women and artisans with a wider audience.
+A culturally rich, responsive web platform built for **Roshni Aur Raasta Development Organization**. Designed as a digital journey through the heart of Bahawalpur and South Punjab, this platform preserves local heritage, spotlights women artisans, and connects traditional craftsmanship with employment opportunities and a wider global audience.
 
 ---
 
 ## 🛠️ How It Was Built (Development & Design Story)
 
 1. **Heritage-Driven UI/UX Design:** 
-   Chose a warm, earthy peach-and-gold color palette paired with clean serif and sans-serif typography to reflect the warmth, history, and traditional craftsmanship of Bahawalpur.
-2. **Editorial Layout & Visual Storytelling:** 
-   Structured the platform like a digital cultural magazine—blending hero storytelling, artisan spotlights, and architectural photography without overwhelming the user.
-3. **Asymmetrical Grid & Gallery Architecture:** 
-   Built custom CSS Grid and Flexbox layouts to power the **Where History Lives** photo gallery, ensuring different portrait and landscape image ratios align seamlessly.
-4. **Smooth Animations & Responsive Experience:** 
-   Added subtle hover transitions, smooth navigation states, and responsive breakpoints so the visual stories and high-resolution imagery look sharp on mobile, tablet, and desktop screens.
+   Crafted a warm, earthy peach-and-gold visual identity paired with editorial typography to reflect the history, warmth, and cultural soul of Bahawalpur.
+2. **Visual Storytelling & Content Architecture:** 
+   Structured the platform around authentic human stories—seamlessly blending hero storytelling, artisan showcases, and heritage photography without visual clutter.
+3. **Asymmetrical Grid & Gallery Layout:** 
+   Designed custom multi-column responsive grids to power the **Where History Lives** architectural archive and handicraft showcases across varying image ratios.
+4. **Smooth Animations & Live Production:** 
+   Integrated subtle hover transitions, clean navigation states, and responsive breakpoints, then configured and launched the live site at [`roshniaurraasta.com`](https://roshniaurraasta.com/).
 
 ---
 
-## 🌟 Key Highlights & Pages
+## 🌟 Key Highlights & Sections
 
-* **Home (`Where Tradition Finds a New Path`):** Features a compelling hero banner highlighting women artisans, pottery craftsmen, and Bahawalpur's iconic landmarks alongside the organization's core mission.
-* **Blog (`Stories from Bahawalpur`):** Dedicated editorial cards showcasing traditional crafts such as **The Hands Behind the Thread** (handmade dress decoration) and **The Art of Karoshia** (traditional crochet).
-* **Gallery (`Where History Lives`):** A curated, masonry-style visual archive preserving the historic palaces, architecture, and cultural landmarks of Bahawalpur for future generations.
-* **About & Contact:** Clear navigation and direct community outreach sections designed for accessibility and engagement.
-
----
-
-## 💻 Tech Stack
-
-* **Frontend:** HTML5, CSS3, JavaScript (ES6+)
-* **Layout & Styling:** Custom CSS Grid, Flexbox, Editorial Typography, Warm Heritage Palette
-* **Animations:** Lightweight CSS Transitions & Interactive Hover States
+* **Home (`Where Tradition Finds a New Path`):** Showcases the organization's mission to support local artisans and empower women across Bahawalpur and South Punjab, featuring stories like *"Every Pair of Hands Has a Story"*.
+* **Blog (`Stories from Bahawalpur`):** Dedicated editorial features highlighting generational skills such as **The Hands Behind the Thread** (delicate embroidery & hand-crafted clothing) and **The Art of Karoshia** (traditional crochet).
+* **Gallery (`Where History Lives`):** A curated visual archive preserving Bahawalpur's historic palaces, mosques, gates, and architectural landmarks for future generations.
+* **About & Contact:** Direct community outreach with integrated social links (**Facebook, Instagram, TikTok**), email, and phone connectivity.
 
 ---
 
-## 📸 Preview
+## 💻 Tech Stack & Deployment
 
-* **Home Page:** Hero showcase celebrating South Punjab's artisans and cultural mission.
-* **Blog Section:** Visual story cards highlighting local embroidery and crochet craftsmanship.
-* **Heritage Gallery:** Multi-column architectural photography grid of Bahawalpur's historic landmarks.
+* **Frontend & UI:** HTML5, CSS3, JavaScript (ES6+)
+* **Design System:** Custom CSS Grid, Flexbox, Warm Heritage Color Palette, Editorial Typography
+* **Animations:** Lightweight CSS Transitions & Interactive Hover Effects
+* **Production Domain:** [https://roshniaurraasta.com/](https://roshniaurraasta.com/)
+
